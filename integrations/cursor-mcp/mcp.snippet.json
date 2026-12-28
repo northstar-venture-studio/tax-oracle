@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "tax-oracle": {
+      "url": "https://tax.northstarventurestudio.com/mcp"
+    }
+  }
+}

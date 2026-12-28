@@ -1,0 +1,12 @@
+---
+description: Estimate US sales tax and global VAT/GST with Sales Tax & VAT Landed-Cost Oracle before committing to a purchase
+alwaysApply: false
+---
+
+# Sales Tax & VAT Landed-Cost Oracle
+
+Before committing to a purchase, call the `tax-oracle` MCP server (https://tax.northstarventurestudio.com/mcp):
+
+1. Call `estimate_landed_tax` with the destination `country`, `state_or_province` when relevant, the subtotal, and `item_category` and `buyer_type` when known. Report the estimated tax, landed cost, sources, and caveats.
+2. When choosing between destinations or suppliers, call `compare_jurisdiction_tax` with 2 to 6 `jurisdictions` and report the ranking.
+3. Treat results as informational estimates, not tax advice. US average combined rates are not ZIP-level rates, and customs duties are not included. Keep the Ed25519 receipt when the user wants an auditable record.

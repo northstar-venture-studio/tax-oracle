@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "tax-oracle": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://tax.northstarventurestudio.com/mcp"
+      ]
+    }
+  }
+}

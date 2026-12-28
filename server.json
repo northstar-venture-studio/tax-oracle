@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.northstar-venture-studio/tax-oracle",
+  "title": "Sales Tax & VAT Landed-Cost Oracle",
+  "description": "US sales-tax and global VAT/GST estimates for commerce and procurement agents.",
+  "repository": {
+    "url": "https://github.com/northstar-venture-studio/tax-oracle",
+    "source": "github"
+  },
+  "websiteUrl": "https://tax.northstarventurestudio.com/llms.txt",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tax.northstarventurestudio.com/mcp"
+    }
+  ]
+}
