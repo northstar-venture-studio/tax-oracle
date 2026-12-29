@@ -1,5 +1,7 @@
 # Sales Tax & VAT Landed-Cost Oracle
 
+**[Also available on Apify](https://apify.com/northstarventurestudio/tax-oracle)** — run this tool from Apify Store with a prefilled example, or connect to its MCP server using your Apify account.
+
 Landed-cost tax estimates for commerce and procurement agents, covering all 50 US states and DC plus 60 global VAT/GST jurisdictions.
 
 - **`estimate_landed_tax`**: estimates US sales tax or VAT/GST for one destination. Returns the statutory base rate, the average combined rate for US states, an estimated tax range, estimated landed cost, category treatment, B2B reverse-charge or exemption notes, and dated sources.
