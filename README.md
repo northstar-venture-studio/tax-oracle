@@ -1,7 +1,5 @@
 # Sales Tax & VAT Landed-Cost Oracle
 
-**[Also available on Apify](https://apify.com/northstarventurestudio/tax-oracle)** — run this tool from Apify Store with a prefilled example, or connect to its MCP server using your Apify account.
-
 Landed-cost tax estimates for commerce and procurement agents, covering all 50 US states and DC plus 60 global VAT/GST jurisdictions.
 
 - **`estimate_landed_tax`**: estimates US sales tax or VAT/GST for one destination. Returns the statutory base rate, the average combined rate for US states, an estimated tax range, estimated landed cost, category treatment, B2B reverse-charge or exemption notes, and dated sources.
@@ -12,17 +10,16 @@ Every result carries an Ed25519-signed receipt (kid `tax-ed25519-2026-12`).
 This repository is the free MIT integration pack: client configuration for Claude and Cursor, a LangChain / x402 example, curl examples, and a receipt verifier. The hosted server is the product; no API key is required for the free tier.
 
 - Live service: https://tax.northstarventurestudio.com
-- Apify Store: [northstarventurestudio/tax-oracle](https://apify.com/northstarventurestudio/tax-oracle)
 - MCP endpoint (Streamable HTTP): `https://tax.northstarventurestudio.com/mcp`
 
 ## Tools and pricing
 
-| Tool | Input | Direct API price | Apify price |
-| --- | --- | --- | --- |
-| `estimate_landed_tax` | `country` (ISO-2 or English name), `state_or_province` (required for US, optional for Canada), amount, optional category and buyer type | 10 free calls/day per IP, then $0.005 USDC | $0.006 |
-| `compare_jurisdiction_tax` | `jurisdictions` (2 to 6), amount, optional category and buyer type | 10 free calls/day per IP, then $0.005 USDC | $0.010 |
+| Tool | Input | Direct API price |
+| --- | --- | --- |
+| `estimate_landed_tax` | `country` (ISO-2 or English name), `state_or_province` (required for US, optional for Canada), amount, optional category and buyer type | 10 free calls/day per IP, then $0.005 USDC |
+| `compare_jurisdiction_tax` | `jurisdictions` (2 to 6), amount, optional category and buyer type | 10 free calls/day per IP, then $0.005 USDC |
 
-The direct free tier is shared across both tools and counted per IP per UTC day (IPv6 bucketed by /64). Paid direct calls settle in USDC on Base via x402 v2. Apify calls are billed per successful event through Apify.
+The direct free tier is shared across both tools and counted per IP per UTC day (IPv6 bucketed by /64). Paid direct calls settle in USDC on Base via x402 v2.
 
 Use `subtotal_usd`, or `subtotal` plus an ISO 4217 `currency` (for example `EUR`). No currency conversion is performed; results are in the input currency. If no subtotal is supplied, the estimate uses 100 units of currency.
 
